@@ -1,0 +1,220 @@
+li{
+    display: inline-block;
+}
+.izap{
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.irelogio{
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.isocial{
+    margin-top: 20px;
+    margin-bottom: 10pz;
+}
+.isocial{
+    margin-top: 70px;
+}
+.d1{
+    background-color: rgb(72, 189, 150);
+}
+.d2{
+    background-color: rgb(86, 105, 58);
+    height: 200px;
+}
+.d3{
+    background-color: rgb(60, 169, 13);
+    height: 200px;
+}
+.d4{
+    background-color: rgb(14, 219, 150);
+    height: 200px;
+}
+.s2{border-top: 4px solid black;
+    background-color: rgb(112, 42, 42);
+    color: white;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-size: 20px;
+}
+.s3 h1{
+    font-size: 24px;
+    font-weight: 800;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+}
+.s3 h2{
+    text-align: justify;
+    font-size: 16px;
+    line-height: 30px;
+    margin-left: 10;
+    margin-right: 10;
+
+}
+.s3 button{
+    color: rgb(244, 8, 189);
+    background-color: rgb(94, 185, 13);
+    padding: 10px;
+    font-size: 20px;
+    border: none;
+    margin-top: 10px;
+
+}
+.s3{
+    background-color: rgb(245, 50, 124);
+}
+.s4 img{
+    width: 15%;
+}
+.s4{
+    background-color: rgb(209, 209, 51);
+}
+.s4 div{
+    background-color: rgb(209, 209, 52);
+    padding: 2%;
+    border-radius: 20px;
+    border: 10px solid rgb(17, 17, 1);
+}
+.s4 h3{
+    color: rgb(47, 47, 173);
+    margin-bottom: 20px;
+}
+.s4 h5{
+    margin-left: 5%;
+    margin-right: 5%;
+    text-align: justify;
+}
+.s5{
+    background-color: rgb(221, 134, 27);
+}
+.s5 h3{
+    line-height: 30px;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+.s6{
+    background-color: rgb(214, 217, 221);
+    text-align: center;
+
+
+}
+.s6 div{
+    background-color: azure;
+    border-radius: 30px;
+    border: 10px solid beige;
+}
+.s6 h2{
+    color: brown;
+    margin-bottom: 10px;
+}
+.s6h3{
+    line-height: 20px;
+    margin-left: 20%;
+    margin-right: 20%;
+}
+.s7 img{
+    height: 200px;
+}
+.faled1{
+    background-color: rgb(132, 49, 210);
+    color: rgb(17, 160, 112);
+    padding: 0px;
+
+}
+.faled2{
+    background-color: rgb(206, 206, 63);
+    color: rgb(45, 49, 49);
+    padding: 20px;
+
+}
+.faled3{
+background-color: brown;
+color: rgb(7, 7, 48);
+padding: 20px;
+    
+    
+}
+.fales3 h1{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 28px;
+    font-weight: 800;
+}
+.fales4{
+    background-color: rgb(184, 145, 224);
+
+}
+.faled5 h1{
+    color: rgb(210, 57, 57);
+    font-size: 24px;
+    font-weight: 900px;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+.faled5 img{
+    margin-top: 20px;
+}
+.parceiros3 div{
+    padding: 20px;
+    border-radius: 40px;
+    border: 5px solid rgb(216, 216, 74)
+
+}
+.parceiros3 img{
+    border-radius: 50px;
+}
+.funcionarioss3{
+    padding-left: 10%;
+    padding-right: 10%;
+}
+.funcionarioss3 div{
+    border: 10px solid white;
+    border-radius: 20px;
+    background-color: rgb(34, 210, 107);
+    
+
+}
+.funcionarioss3 img{
+    height: 250px;
+    margin-top: 20px;
+}
+.funcionarioss3 h1{
+    font-size: 18px;
+    font-weight: 900px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.funcionarioss3 h2{
+    font-size: 16px;
+    background-color: black;
+    color: beige;
+    padding: 2px;
+    width: 80%;
+    margin-left: 10%;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    
+}
+.servicoss3{
+    margin-left: 10%;
+    margin-right: 10%;
+}
+.servicoss3 div{
+    border: 10px solid white;
+    border-radius: 20px;
+    background-color: rgb(168, 149, 184);
+}
+.servicoss3 img{
+    height: 300px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.servicoss h1{
+    font-size: 20px;
+    margin-top: 20px;
+}
+a{
+color: aliceblue;
+}
